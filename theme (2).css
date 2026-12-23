@@ -1,0 +1,16 @@
+:root{--bg:#2B1A13;--paper:#F4E9DA;--accent:#C0714A;--display:'Almarai';--body:'Cairo'}
+.hero-art .fold{position:absolute;inset:0}
+.hero-art svg{width:100%;height:100%}
+.hero-art .fold svg path{fill:none;stroke:color-mix(in srgb,var(--accent) 45%,transparent);stroke-width:1}
+.hero-art .wash{position:absolute;inset:0;background:radial-gradient(120% 80% at 80% 10%,color-mix(in srgb,var(--accent) 24%,transparent),transparent 60%)}
+.hero-fig::after{background:linear-gradient(200deg,transparent 45%,color-mix(in srgb,var(--bg) 70%,transparent))}
+.offer{position:relative;overflow:hidden}
+.offer .big{font-family:var(--display);font-weight:800;font-size:clamp(30px,5vw,56px);line-height:1;color:var(--accent)}
+.offer ul{list-style:none;padding:0;margin:18px 0 0;font-size:14px;opacity:.78}
+.offer li{padding:8px 0;border-bottom:1px solid color-mix(in srgb,var(--paper) 12%,transparent)}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.gal .media{aspect-ratio:1/1}
+@media(max-width:900px){.gal{grid-template-columns:repeat(2,1fr)}}
+
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
+.chips span{font-size:12.5px;font-weight:700;border:1px solid color-mix(in srgb,var(--paper) 26%,transparent);padding:7px 13px;border-radius:999px;color:var(--accent)}
